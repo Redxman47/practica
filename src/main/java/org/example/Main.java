@@ -13,5 +13,6 @@ public class Main {
             // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
             System.out.println("j = " + i);
         }System.out.println("a^5");
+        System.out.println("b^a");
     }
 }
